@@ -38,3 +38,9 @@ This is a development version. The review found source defects in location impor
 The connector uses SOAP with token-based authentication. Oracle has announced SOAP removal in NetSuite 2028.2 and restrictions on new TBA integrations beginning in 2027.1. See [NetSuite setup](https://github.com/mage-os-lab/module-netsuite-connector/wiki/NetSuite-Setup) for the current primary sources and planning implications.
 
 The code was contributed by Rocket Web Inc. The [Composer manifest](https://github.com/mage-os-lab/module-netsuite-connector/blob/fec65e2b67e18da3d9d3bf4c007d3c7fd5228537/composer.json) declares OSL-3.0 and AFL-3.0; the repository includes [LICENSE.txt](https://github.com/mage-os-lab/module-netsuite-connector/blob/fec65e2b67e18da3d9d3bf4c007d3c7fd5228537/LICENSE.txt). No implementation schedule, throughput, or paid support commitment is established by this wiki.
+
+## Getting help
+
+For setup and troubleshooting, use the [NetSuite Connector support bot on Rocket Web](https://rocketweb.com/netsuite-connector-for-magento). Select **Open support chat** on the product page.
+
+Use [GitHub Issues](https://github.com/mage-os-lab/module-netsuite-connector/issues) for reproducible defects and feature requests. Do not post credentials, customer data, private NetSuite records, or unredacted connector logs.
